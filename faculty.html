@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty | English Department</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- header/nav -->
+<header class="header-banner">
+    <img src="images/logo kgarts.jpeg" class="logo" alt="English Banner" width="100%">
+    <div class="title">
+        <h1>ENGLISH DEPARTMENT</h1>
+        <h3>Govt. Arts & Science College, Raigarh</h3>
+    </div>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="faculty.html" class="active">Faculty</a>
+    <a href="academics.html">Academics</a>
+    <a href="research.html">Research</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="achievement.html">Achievements</a>
+</nav>
+
+<section class="content">
+    <h2>Faculty Members</h2>
+
+   <table id="facultyTable" class="faculty-table">
+    <tr>
+        <th>Photo</th>
+        <th>Name</th>
+        <th>Designation</th>
+        <th>Qualification</th>
+        <th>Action</th>
+    </tr>
+        <tr>
+            <td>
+            <img src="images/Tanuja.jpg" class="faculty-photo" alt="Prof. Tanuja Anant Jandge">
+            </td>
+            <td>Mrs. Tanuja Anant Jandge</td>
+            <td>Assistant Professor</td>
+            <td>BDS.MA(English)</td>
+            
+        </tr>
+        <tr>
+            <td>
+            <img src="images/Shivkant.jpg" class="faculty-photo" alt="Prof.Shivakant Ijardar">
+            </td>
+            <td>Mr. Shivakant Ijardar </td>
+            <td>Assistant Professor(English)</td>
+            <td>MA,M.Phil.PGDTE(CIEFL Hyd.)</td>
+            
+        </tr>
+        <tr>
+            <td>
+            <img src="images/Kishore Kumar.jpg" class="faculty-photo" alt="Prof.Kishore Kumar">
+            </td>
+            <td>Mr. Kishore Kumar</td>
+            <td>Assistant Professor</td>
+            <td>M.A.English,CGSET</td>
+            
+        </tr>
+        <tr>
+            <td>
+            <img src="images/narayani2.jpg" class="faculty-photo" alt="Prof.Narayani Shukla">
+            </td>
+            <td>Mrs. Narayani Shukla</td>
+            <td>Guest lecturer (English)</td>
+            <td>M.A.,M.Phil</td>
+        
+        </tr>
+    </table>
+    <section class="content">
+
+    <h2>Faculty Members</h2>
+
+    <!-- Admin Buttons -->
+    <div class="admin-buttons">
+        <button onclick="openForm()">➕ Add Faculty</button>
+    </div>
+
+   <!-- Faculty Form -->
+<div id="facultyForm" class="form-box">
+    <h3>Add Faculty</h3>
+
+    <input type="file" id="photo" accept="image/*">
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="designation" placeholder="Designation">
+    <input type="text" id="qualification" placeholder="Qualification">
+
+    <button onclick="addFaculty()">Create</button>
+</div>
+
+   
+
+</section>
+
+<script src="script.js"></script>
+
+
+</section>
+
+<footer>
+    © 2025 English Department | Govt. Arts & Science College, Raigarh
+</footer>
+
+</body>
+</html>
